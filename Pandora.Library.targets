@@ -1,0 +1,5 @@
+<Project>
+	<ItemGroup>
+		<None Include="$(MSBuildThisFileDirectory)../pandora/**" Link="pandora/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+	</ItemGroup>
+</Project>

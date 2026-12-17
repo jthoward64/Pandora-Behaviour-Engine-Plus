@@ -28,7 +28,10 @@ public class PackFile : IEquatable<PackFile>, IPackFile
 
 	public static readonly string RootContainerInsertPath = "__data__/top";
 
-	private static readonly string TemplateRootPath = Path.Combine(
+	/// <summary>
+	/// Folder output paths are relative to; a program using this as a library sets its own.
+	/// </summary>
+	public static string TemplateRootPath { get; set; } = Path.Combine(
 		Path.GetDirectoryName(Process.GetCurrentProcess().MainModule?.FileName)!,
 		"Pandora_Engine",
 		"Skyrim",
