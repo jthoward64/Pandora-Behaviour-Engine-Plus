@@ -186,7 +186,7 @@ public class PandoraAssembler
 		foreach (FileInfo patchFile in directoryInfo.GetFiles("*.txt"))
 		{
 			if (
-				!ProjectManager.TryGetProject(patchFile.Name, out var project)
+				!ProjectManager.TryGetProject(Path.GetFileNameWithoutExtension(patchFile.Name), out var project)
 				|| project.AnimSetData == null
 			)
 			{
